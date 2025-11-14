@@ -1,13 +1,20 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from 'react'
+import Sidebar from './components/Sidebar'
+import Home from './pages/Home'
+import Collections from './pages/Collections'
+import Profile from './pages/Profile'
+import { Routes, Route } from 'react-router-dom'
 
-function App() {
-  const [count, setCount] = useState(0)
-
+const App = () => {
   return (
-   <p className='text-[50px]'>Hello world</p>
+    <div>
+      <Sidebar/>
+      <Routes>
+        <Route path='/' element={<Home/>}/>
+        <Route path='/collections' element={<Collections/>}/>
+        <Route path='/profile' element={<Profile/>}/>
+      </Routes>
+    </div>
   )
 }
 

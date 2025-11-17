@@ -1,1 +1,33 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  /* Colors */
+  --color-sidebar-bg: #111111;
+  --color-dashboard-bg: #f6f6f6;
+  --color-card-bg: #ffffff;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #555555;
+  --color-link-hover: #888888;
+
+  /* Fonts */
+  --font-heading: 'Clash Display', sans-serif;
+  --heading-weight: 500;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+}
+
+.font-heading {
+  font-family: 'Clash Display', sans-serif;
+  font-weight: var(--heading-weight);
+}
+
+.font-body {
+  font-family: 'Satoshi', sans-serif;
+}
